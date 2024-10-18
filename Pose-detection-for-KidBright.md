@@ -77,12 +77,9 @@ update submodule
     ./start_app.sh
 
 
-ณ ตอนนี้แม้ว่าทุกอย่างจะดูราบรื่น แต่ก็ไม่สามารถ run pose detection ได้ โดยเกิด error ในขั้นตอนของการ forward model ซึ่งเป็น code ส่วนที่ไม่ได้เปิดเผย
+ณ ตอนนี้แม้ว่าทุกอย่างจะดูราบรื่น แต่ก็ไม่สามารถ run pose detection ได้ โดยเกิด error ในขั้นตอนของการ forward model ซึ่งเป็น code ส่วนที่ไม่ได้เปิดเผย ทำให้ยากในการทำความเข้าใจปัญหา
 
 <img width="492" alt="Screenshot 2567-09-24 at 20 24 34" src="https://github.com/user-attachments/assets/d2f918bc-4f26-4ec2-a4f0-ac42f627bf6c">
-
-
-
 
 
 ## แนวทางการแก้ไข
